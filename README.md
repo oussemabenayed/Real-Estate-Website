@@ -1,12 +1,12 @@
 <div align="center">
   <div class="logo-container">
-    <img src="./frontend/src/assets/home-regular-24.png" alt="BuildEstate Logo" width="150" />
+    <img src="./frontend/src/assets/home-regular-24.png" alt="ourHome Logo" width="150" />
   </div>
   
   <!-- Animated Background Styling -->
   <div align="center">
     <a href="https://real-estate-website-sepia-two.vercel.app" target="_blank">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2563EB&center=true&vCenter=true&random=false&width=500&lines=BuildEstate;Modern+Real+Estate+Platform;AI-Powered+Insights" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2563EB&center=true&vCenter=true&random=false&width=500&lines=ourHome;Modern+Real+Estate+Platform;AI-Powered+Insights" alt="Typing SVG" />
     </a>
   </div>
   
@@ -18,14 +18,14 @@
   [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=20232A)](https://tailwindcss.com/)
   [![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white&labelColor=20232A)](https://www.framer.com/motion/)
   
-  <a href="https://buildestate.vercel.app" target="_blank"><img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Site-4285F4?style=for-the-badge&logoColor=white&labelColor=2c3e50" alt="Live Demo" /></a>
+  <a href="https://ourhome.vercel.app" target="_blank"><img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Site-4285F4?style=for-the-badge&logoColor=white&labelColor=2c3e50" alt="Live Demo" /></a>
   <a href="#%EF%B8%8F-installation"><img src="https://img.shields.io/badge/SETUP-Installation_Guide-00C853?style=for-the-badge&logoColor=white&labelColor=2c3e50" alt="Installation Guide" /></a>
   <a href="https://github.com/AAYUSH412/Real-Estate-Website/issues/new"><img src="https://img.shields.io/badge/SUPPORT-Report_Bug-F44336?style=for-the-badge&logoColor=white&labelColor=2c3e50" alt="Report Bug" /></a>
   <a href="#-contributing"><img src="https://img.shields.io/badge/COMMUNITY-Contribute-FF9800?style=for-the-badge&logoColor=white&labelColor=2c3e50" alt="Contribute" /></a>
 </div>
 
 <div align="center">
-  <img src="https://ik.imagekit.io/xh3awoalr/Property/github/animated-demo.gif" alt="BuildEstate Demo" width="90%" />
+  <img src="https://ik.imagekit.io/xh3awoalr/Property/github/animated-demo.gif" alt="ourHome Demo" width="90%" />
 </div>
 
 <br>
@@ -91,7 +91,7 @@
   <summary><h3>🎭 Interactive Animations</h3></summary>
   <br>
 
-  <p>BuildEstate features expertly crafted animations that enhance the user experience:</p>
+  <p>ourHome features expertly crafted animations that enhance the user experience:</p>
 
   <ul>
     <li><strong>Page Transitions:</strong> Smooth fade and slide transitions between routes</li>
@@ -139,7 +139,7 @@
 
 ## 📋 Project Overview
 
-BuildEstate is a modern real estate platform that combines traditional property listing features with cutting-edge AI technology. The platform helps users find their ideal properties while providing valuable investment insights through machine learning algorithms.
+ourHome is a modern real estate platform that combines traditional property listing features with cutting-edge AI technology. The platform helps users find their ideal properties while providing valuable investment insights through machine learning algorithms.
 
 The application consists of three main parts:
 - **Frontend:** User-facing website with property listings and AI analysis tools
@@ -274,7 +274,7 @@ This will populate your database with sample properties, users, and appointments
 
 After running the seed script, you can log in to the admin panel with:
 
-- **Email:** admin@buildestate.com
+- **Email:** admin@ourhome.com
 - **Password:** admin123
 </details>
 
@@ -324,7 +324,7 @@ project/
 
 ### Property Search & Discovery
 
-BuildEstate offers a sophisticated property search system with multiple filtering options:
+ourHome offers a sophisticated property search system with multiple filtering options:
 
 - **Location-based search** with map integration
 - **Price range filters** with dynamic market comparison
@@ -335,7 +335,7 @@ BuildEstate offers a sophisticated property search system with multiple filterin
 ### AI-Powered Market Analysis
 
 <div align="center">
-  <img src="https://github.com/AAYUSH412/Real-Estate-Website/blob/main/frontend/src/assets/home-regular-24.png?raw=true" width="0" height="0" alt="BuildEstate">
+  <img src="https://github.com/AAYUSH412/Real-Estate-Website/blob/main/frontend/src/assets/home-regular-24.png?raw=true" width="0" height="0" alt="ourHome">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=AAYUSH412&theme=react-dark&hide_border=true&area=true" width="85%">
 </div>
 
@@ -362,7 +362,7 @@ The platform offers comprehensive user account features:
 
 ## 💌 Newsletter Management
 
-BuildEstate includes a newsletter system for property updates and market trends:
+ourHome includes a newsletter system for property updates and market trends:
 
 - **Subscription management** via user profile
 - **Email preference center** for customizing update frequency
@@ -429,7 +429,7 @@ For additional help, [open an issue](https://github.com/AAYUSH412/Real-Estate-We
 
 ## 🤝 Contributing
 
-We welcome contributions to BuildEstate! Please follow these steps:
+We welcome contributions to ourHome! Please follow these steps:
 
 1. **Fork the repository**
 2. **Create a feature branch:**
@@ -490,7 +490,7 @@ Special thanks to all contributors and the open source community.
 <br>
 
 <div align="center">
-  <img src="./frontend/src/assets/home-regular-24.png" alt="BuildEstate Logo" width="40" />
+  <img src="./frontend/src/assets/home-regular-24.png" alt="ourHome Logo" width="40" />
   <p>Built with ❤️ by Aayush Vaghela</p>
-  <p>© 2025 BuildEstate. All Rights Reserved.</p>
+  <p>© 2025 ourHome. All Rights Reserved.</p>
 </div>
