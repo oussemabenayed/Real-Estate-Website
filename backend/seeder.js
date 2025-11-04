@@ -338,7 +338,7 @@ const seedDatabase = async () => {
     
     console.log('\n🎉 Database seeded successfully!');
     console.log('\n📋 Sample Login Credentials:');
-    console.log('Admin: admin@buildestate.com / admin123');
+    console.log('Admin: admin@ourhome.com / admin123');
     console.log('User: ahmed.benali@email.com / password123');
     
   } catch (error) {
